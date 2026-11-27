@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "gloam": {
-    "version": "0.7.7",
-    "describe": "0.7.7",
+    "version": "0.7.8",
+    "describe": "0.7.8",
     "commit": "",
     "command_line": "gloam --fetch --extensions=all,-GL_EXT_direct_state_access,-GL_EXT_separate_shader_objects,-GL_EXT_vertex_shader,-GL_SUNX_constant_data,-GL_SUN_convolution_border_modes,-GL_SUN_global_alpha,-GL_SUN_mesh_array,-GL_SUN_slice_accum,-GL_SUN_triangle_list,-GL_SUN_vertex,-GL_SGIX_async,-GL_SGIX_async_histogram,-GL_SGIX_async_pixel,-GL_SGIX_blend_alpha_minmax,-GL_SGIX_calligraphic_fragment,-GL_SGIX_clipmap,-GL_SGIX_convolution_accuracy,-GL_SGIX_depth_pass_instrument,-GL_SGIX_depth_texture,-GL_SGIX_flush_raster,-GL_SGIX_fog_offset,-GL_SGIX_fragment_lighting,-GL_SGIX_framezoom,-GL_SGIX_igloo_interface,-GL_SGIX_instruments,-GL_SGIX_interlace,-GL_SGIX_ir_instrument1,-GL_SGIX_list_priority,-GL_SGIX_pixel_texture,-GL_SGIX_pixel_tiles,-GL_SGIX_polynomial_ffd,-GL_SGIX_reference_plane,-GL_SGIX_resample,-GL_SGIX_scalebias_hint,-GL_SGIX_shadow,-GL_SGIX_shadow_ambient,-GL_SGIX_sprite,-GL_SGIX_subsample,-GL_SGIX_tag_sample_buffer,-GL_SGIX_texture_add_env,-GL_SGIX_texture_coordinate_clamp,-GL_SGIX_texture_lod_bias,-GL_SGIX_texture_multi_buffer,-GL_SGIX_texture_scale_bias,-GL_SGIX_vertex_preclip,-GL_SGIX_ycrcb,-GL_SGIX_ycrcb_subsample,-GL_SGIX_ycrcba,-GL_NV_half_float,-GL_OES_byte_coordinates,-GL_ANGLE_robust_client_memory,-GL_ANGLE_shader_pixel_local_storage, --predecessors --promoted --api=gl:core,gles2,vulkan,egl,glx,wgl --baseline=gl:core=3.3,gles2=3.0 --out-path C:\\cygwin64\\home\\steven\\dev\\darwinia\\contrib\\gloam --merge c --alias --loader"
   },
@@ -32,7 +32,7 @@
       "repo": "angle/angle",
       "repo_url": "https://chromium.googlesource.com/angle/angle",
       "path_in_repo": "scripts/egl_angle_ext.xml",
-      "commit": "dc5c33695153c9354b8286684f6d0d3b5d74db90",
+      "commit": "6d3ed8b68d10901b7c95477a6c8f926792bc47fa",
       "blob": "8e0552967066755410d122b9f3e3d41ad94e89e4"
     },
     "gl.xml": {
@@ -46,8 +46,8 @@
       "repo": "angle/angle",
       "repo_url": "https://chromium.googlesource.com/angle/angle",
       "path_in_repo": "scripts/gl_angle_ext.xml",
-      "commit": "dc5c33695153c9354b8286684f6d0d3b5d74db90",
-      "blob": "67eca0d0344a1d2d136de08c32a6fc544ff55fbb"
+      "commit": "6d3ed8b68d10901b7c95477a6c8f926792bc47fa",
+      "blob": "92dbe5c39efb7c58d39f7f10f6a717d70a6b24a7"
     },
     "glsl_exts.xml": {
       "repo": "tycho/gloam-registry",
@@ -67,8 +67,8 @@
       "repo": "KhronosGroup/Vulkan-Docs",
       "repo_url": "https://github.com/KhronosGroup/Vulkan-Docs",
       "path_in_repo": "xml/vk.xml",
-      "commit": "f7de774cace1509af0f10b8d859c973b5354ff62",
-      "blob": "c99ffb17d2a4bc6f8dd94dda6537a0c11a3fb8b3"
+      "commit": "d4e43a045c9aaaaee930bf6d0ca404a3ee389ba8",
+      "blob": "8ebbf8a550c5443d4a79d29aedc183f66f75344a"
     },
     "vk_video/vulkan_video_codec_av1std.h": {
       "repo": "KhronosGroup/Vulkan-Headers",
@@ -195,7 +195,7 @@
     },
     {
       "path": "include/gloam/egl.h",
-      "blob": "9bfdc3f82b1537650db88fb7b0475d08c55e7242",
+      "blob": "cd2daa22d664cab582edc20eca84689efafe05ac",
       "derived_from": [
         "EGL/eglplatform.h",
         "KHR/khrplatform.h",
@@ -206,7 +206,7 @@
     },
     {
       "path": "include/gloam/gl.h",
-      "blob": "2fd35a6a745992e3131db78ade565b236d1e48aa",
+      "blob": "077f02883a12672092bd608519d643efd6f41c4c",
       "derived_from": [
         "KHR/khrplatform.h",
         "gl.xml",
@@ -217,7 +217,7 @@
     },
     {
       "path": "include/gloam/glx.h",
-      "blob": "87687acca9517e8f9577f8d3cc8efe30325a78c1",
+      "blob": "5964cce12ad63306776ee217d21e445ffafbe4ca",
       "derived_from": [
         "glx.xml",
         "xxhash.h"
@@ -225,7 +225,7 @@
     },
     {
       "path": "include/gloam/vk.h",
-      "blob": "646be8927415e86976244d91d278d88dba9fe987",
+      "blob": "9ae52df03a7a3161954734426586081bfd8e7533",
       "derived_from": [
         "vk.xml",
         "vk_video/vulkan_video_codec_av1std.h",
@@ -245,7 +245,7 @@
     },
     {
       "path": "include/gloam/wgl.h",
-      "blob": "5ec2ab15df7c9940cf16cfaa3d346998eab34a8b",
+      "blob": "5817b06c0b97f6adfb6ba02917cc74ee5d54b031",
       "derived_from": [
         "wgl.xml",
         "xxhash.h"
@@ -365,7 +365,7 @@
     },
     {
       "path": "src/egl.c",
-      "blob": "0964436e6284cbca1740b17bf43c807540e98c41",
+      "blob": "ba5e87390844c0149a23bf418519fc74b921d89e",
       "derived_from": [
         "EGL/eglplatform.h",
         "KHR/khrplatform.h",
@@ -376,7 +376,7 @@
     },
     {
       "path": "src/gl.c",
-      "blob": "5d3859d4096ab362d402ad744d480724210b0a66",
+      "blob": "168adccac5c62be4b4b03a034c1c5f082be77f5b",
       "derived_from": [
         "KHR/khrplatform.h",
         "gl.xml",
@@ -387,7 +387,7 @@
     },
     {
       "path": "src/glx.c",
-      "blob": "5d66528e8b470130a0f4a26e62d3cf933502d4d1",
+      "blob": "49ad32fd354546663063d96a2bae9e0eaac29463",
       "derived_from": [
         "glx.xml",
         "xxhash.h"
@@ -395,7 +395,7 @@
     },
     {
       "path": "src/vk.c",
-      "blob": "1ac8bb45ace50d001f4e813b310e294efbab5ea3",
+      "blob": "c3fb5323b13e184a56e901c6a4441d19f53dcbc1",
       "derived_from": [
         "vk.xml",
         "vk_video/vulkan_video_codec_av1std.h",
@@ -415,7 +415,7 @@
     },
     {
       "path": "src/wgl.c",
-      "blob": "25eff559352ffd416a3adc7558450e41ca23790e",
+      "blob": "665c8ea54fd6717d1648ee33a7b1aa2bd580fffa",
       "derived_from": [
         "wgl.xml",
         "xxhash.h"
